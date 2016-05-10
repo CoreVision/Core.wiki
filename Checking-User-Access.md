@@ -8,4 +8,6 @@ For securing a action you can use the ClaimsPrincipalPermission-Attribute, e.g.:
 
 
 If you want to get to know if the User has access to a specific controller/ action you can use
+
+
 var hasAccess = this.User.HasAccess("TestController", "Index");

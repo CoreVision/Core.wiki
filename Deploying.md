@@ -1,6 +1,6 @@
 It is necessary to add this information to the publish file:
 
-` <PropertyGroup>
+ <PropertyGroup>
     <PipelineCollectFilesPhaseDependsOn>IncludeFiles;;</PipelineCollectFilesPhaseDependsOn>
   </PropertyGroup>
   <Target Name="IncludeFiles">
@@ -24,4 +24,4 @@ It is necessary to add this information to the publish file:
       </FilesForPackagingFromProject>
     </ItemGroup>
 
-  </Target>`
+  </Target>
